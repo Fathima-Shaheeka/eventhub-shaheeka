@@ -7,3 +7,6 @@ I studied Semantic HTML and Git branching. I learned how to use HTML tags and us
 - Studied CSS Box Model.
 - Learned about CSS Units.
 - Created and practiced base styles using CSS.
+
+
+Learned to arrange webpage elements using CSS Flexbox and Grid properties.
