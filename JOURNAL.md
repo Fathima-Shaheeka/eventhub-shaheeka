@@ -10,3 +10,5 @@ I studied Semantic HTML and Git branching. I learned how to use HTML tags and us
 
 
 Learned to arrange webpage elements using CSS Flexbox and Grid properties.
+
+Learned to create responsive event cards using CSS Grid.
