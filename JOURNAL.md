@@ -1,0 +1,4 @@
+Today, I studied the Figma design and understood its main colors, spacing, sizes, and components.
+
+
+I studied Semantic HTML and Git branching. I learned how to use HTML tags and used them to create the HTML structure for the Home page.
