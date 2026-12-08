@@ -20,3 +20,8 @@ Learned to design an Event Detail Page using HTML and CSS.
 • Learned about HTML form elements such as <form>, <label>, and <input>.
 • Practiced styling booking form elements using CSS.
 • Learned about the basics of  accessibility.
+
+
+ Studied JavaScript variables, data types, operators, functions, scope, and closures, and prepared notes on these topics.
+ Practiced creating utility functions such as formatDate, formatPrice, and seatsLeft.
+ checked with small console test.
