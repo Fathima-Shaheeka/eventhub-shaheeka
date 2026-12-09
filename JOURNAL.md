@@ -25,3 +25,8 @@ Learned to design an Event Detail Page using HTML and CSS.
  Studied JavaScript variables, data types, operators, functions, scope, and closures, and prepared notes on these topics.
  Practiced creating utility functions such as formatDate, formatPrice, and seatsLeft.
  checked with small console test.
+ 
+
+• Completed self-study on JavaScript Arrays and Objects.
+• Learned and practiced Array Methods such as map(), filter(), reduce(), and find(), along with Destructuring.
+• Built basic search and filter logic using a local array of events.
