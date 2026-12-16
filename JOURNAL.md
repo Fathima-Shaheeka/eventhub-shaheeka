@@ -32,3 +32,5 @@ Learned to design an Event Detail Page using HTML and CSS.
 • Built basic search and filter logic using a local array of events.
 
 Set up json-server and created a db.json file with 20 sample events. Added the npm run api script to the project. Learned about getEvents(), getEvent(id), and createBooking() functions. Also learned basic API error handling.
+
+Fetched events from the API and displayed them on the page. Added loading, empty, and error messages to handle different API states.

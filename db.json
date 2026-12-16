@@ -2,6 +2,7 @@
   "events": [
     {
       "id": "1",
+      "image": "public/Music Festival 2027.jpg",
       "title": "Music Festival 2027",
       "description": "Enjoy live music performances.",
       "category": "Music",
@@ -12,6 +13,7 @@
     },
     {
       "id": "2",
+      "image": "public/Tech Conference.jpg",
       "title": "Tech Conference",
       "description": "Explore the latest technology trends.",
       "category": "Technology",
@@ -22,6 +24,7 @@
     },
     {
       "id": "3",
+      "image": "public/Cricket Tournament.jpg",
       "title": "Cricket Tournament",
       "description": "Watch an exciting cricket tournament.",
       "category": "Sports",
@@ -32,6 +35,7 @@
     },
     {
       "id": "4",
+      "image": "public/Photography Workshop.jpg",
       "title": "Photography Workshop",
       "description": "Learn professional photography skills.",
       "category": "Education",
@@ -42,6 +46,7 @@
     },
     {
       "id": "5",
+      "image": "public/food carnival.jpg",
       "title": "Food Carnival",
       "description": "Discover delicious local and international food.",
       "category": "Food",
@@ -52,6 +57,7 @@
     },
     {
       "id": "6",
+      "image": "public/Art Exhibition.jpeg",
       "title": "Art Exhibition",
       "description": "Explore creative artwork by local artists.",
       "category": "Art",
@@ -62,6 +68,7 @@
     },
     {
       "id": "7",
+      "image": "public/Web Development Bootcamp.jpg",
       "title": "Web Development Bootcamp",
       "description": "Learn HTML, CSS, JavaScript and React.",
       "category": "Technology",
@@ -72,6 +79,7 @@
     },
     {
       "id": "8",
+      "image": "public/Dance Competition.jpg",
       "title": "Dance Competition",
       "description": "Enjoy amazing dance performances.",
       "category": "Entertainment",
@@ -82,6 +90,7 @@
     },
     {
       "id": "9",
+      "image": "public/Business Summit.jpg",
       "title": "Business Summit",
       "description": "Learn business strategies from experts.",
       "category": "Business",
@@ -92,6 +101,7 @@
     },
     {
       "id": "10",
+      "image": "public/Football Championship.jpg",
       "title": "Football Championship",
       "description": "Watch an exciting football championship.",
       "category": "Sports",
@@ -102,6 +112,7 @@
     },
     {
       "id": "11",
+      "image": "public/Coding Workshop.jpg",
       "title": "Coding Workshop",
       "description": "Improve your programming skills.",
       "category": "Technology",
@@ -112,6 +123,7 @@
     },
     {
       "id": "12",
+      "image": "",
       "title": "Classical Music Night",
       "description": "Experience a beautiful classical music concert.",
       "category": "Music",
@@ -122,6 +134,7 @@
     },
     {
       "id": "13",
+      "image": "",
       "title": "Photography Exhibition",
       "description": "View stunning photographs from talented photographers.",
       "category": "Art",
@@ -132,6 +145,7 @@
     },
     {
       "id": "14",
+      "image": "",
       "title": "Startup Networking Event",
       "description": "Connect with entrepreneurs and startups.",
       "category": "Business",
@@ -142,6 +156,7 @@
     },
     {
       "id": "15",
+      "image": "",
       "title": "Yoga and Wellness Workshop",
       "description": "Learn yoga and healthy lifestyle practices.",
       "category": "Education",
@@ -152,6 +167,7 @@
     },
     {
       "id": "16",
+      "image": "",
       "title": "Beach Music Party",
       "description": "Enjoy music and entertainment at the beach.",
       "category": "Entertainment",
@@ -162,6 +178,7 @@
     },
     {
       "id": "17",
+      "image": "",
       "title": "Digital Marketing Seminar",
       "description": "Discover modern digital marketing techniques.",
       "category": "Education",
@@ -172,6 +189,7 @@
     },
     {
       "id": "18",
+      "image": "",
       "title": "Street Food Festival",
       "description": "Taste a variety of delicious street foods.",
       "category": "Food",
@@ -182,6 +200,7 @@
     },
     {
       "id": "19",
+      "image": "",
       "title": "Badminton Tournament",
       "description": "Watch exciting badminton matches.",
       "category": "Sports",
@@ -192,6 +211,7 @@
     },
     {
       "id": "20",
+      "image": "",
       "title": "Creative Design Workshop",
       "description": "Learn graphic design and creative techniques.",
       "category": "Art",
@@ -222,7 +242,27 @@
       "email": "shaheeka@gmail.com",
       "guests": 1,
       "id": "3Rxr1th7Yx8"
+    },
+    {
+      "eventId": "1",
+      "name": "Shaheeka",
+      "email": "shaheeka@gmail.com",
+      "guests": 2,
+      "id": "5yjehG1ksKU"
+    },
+    {
+      "eventId": "1",
+      "name": "Shaheeka",
+      "email": "shaheeka@gmail.com",
+      "guests": 2,
+      "id": "GyuqLD8Y4XM"
+    },
+    {
+      "eventId": "1",
+      "name": "Shaheeka",
+      "email": "shaheeka@gmail.com",
+      "guests": 2,
+      "id": "835VG4kMgMY"
     }
   ]
 }
-
