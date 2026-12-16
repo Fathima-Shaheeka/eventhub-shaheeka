@@ -1,0 +1,228 @@
+{
+  "events": [
+    {
+      "id": "1",
+      "title": "Music Festival 2027",
+      "description": "Enjoy live music performances.",
+      "category": "Music",
+      "city": "Colombo",
+      "date": "2027-01-10",
+      "price": 2500,
+      "availableSeats": 100
+    },
+    {
+      "id": "2",
+      "title": "Tech Conference",
+      "description": "Explore the latest technology trends.",
+      "category": "Technology",
+      "city": "Kandy",
+      "date": "2027-01-15",
+      "price": 3000,
+      "availableSeats": 80
+    },
+    {
+      "id": "3",
+      "title": "Cricket Tournament",
+      "description": "Watch an exciting cricket tournament.",
+      "category": "Sports",
+      "city": "Galle",
+      "date": "2027-01-20",
+      "price": 1500,
+      "availableSeats": 200
+    },
+    {
+      "id": "4",
+      "title": "Photography Workshop",
+      "description": "Learn professional photography skills.",
+      "category": "Education",
+      "city": "Colombo",
+      "date": "2027-01-25",
+      "price": 2000,
+      "availableSeats": 40
+    },
+    {
+      "id": "5",
+      "title": "Food Carnival",
+      "description": "Discover delicious local and international food.",
+      "category": "Food",
+      "city": "Negombo",
+      "date": "2027-02-01",
+      "price": 1000,
+      "availableSeats": 150
+    },
+    {
+      "id": "6",
+      "title": "Art Exhibition",
+      "description": "Explore creative artwork by local artists.",
+      "category": "Art",
+      "city": "Kandy",
+      "date": "2027-02-05",
+      "price": 500,
+      "availableSeats": 60
+    },
+    {
+      "id": "7",
+      "title": "Web Development Bootcamp",
+      "description": "Learn HTML, CSS, JavaScript and React.",
+      "category": "Technology",
+      "city": "Colombo",
+      "date": "2027-02-10",
+      "price": 5000,
+      "availableSeats": 50
+    },
+    {
+      "id": "8",
+      "title": "Dance Competition",
+      "description": "Enjoy amazing dance performances.",
+      "category": "Entertainment",
+      "city": "Jaffna",
+      "date": "2027-02-15",
+      "price": 1200,
+      "availableSeats": 100
+    },
+    {
+      "id": "9",
+      "title": "Business Summit",
+      "description": "Learn business strategies from experts.",
+      "category": "Business",
+      "city": "Colombo",
+      "date": "2027-02-20",
+      "price": 4000,
+      "availableSeats": 70
+    },
+    {
+      "id": "10",
+      "title": "Football Championship",
+      "description": "Watch an exciting football championship.",
+      "category": "Sports",
+      "city": "Galle",
+      "date": "2027-02-25",
+      "price": 1800,
+      "availableSeats": 250
+    },
+    {
+      "id": "11",
+      "title": "Coding Workshop",
+      "description": "Improve your programming skills.",
+      "category": "Technology",
+      "city": "Kandy",
+      "date": "2027-03-01",
+      "price": 2500,
+      "availableSeats": 45
+    },
+    {
+      "id": "12",
+      "title": "Classical Music Night",
+      "description": "Experience a beautiful classical music concert.",
+      "category": "Music",
+      "city": "Colombo",
+      "date": "2027-03-05",
+      "price": 2000,
+      "availableSeats": 120
+    },
+    {
+      "id": "13",
+      "title": "Photography Exhibition",
+      "description": "View stunning photographs from talented photographers.",
+      "category": "Art",
+      "city": "Galle",
+      "date": "2027-03-10",
+      "price": 800,
+      "availableSeats": 90
+    },
+    {
+      "id": "14",
+      "title": "Startup Networking Event",
+      "description": "Connect with entrepreneurs and startups.",
+      "category": "Business",
+      "city": "Colombo",
+      "date": "2027-03-15",
+      "price": 1500,
+      "availableSeats": 60
+    },
+    {
+      "id": "15",
+      "title": "Yoga and Wellness Workshop",
+      "description": "Learn yoga and healthy lifestyle practices.",
+      "category": "Education",
+      "city": "Negombo",
+      "date": "2027-03-20",
+      "price": 1000,
+      "availableSeats": 35
+    },
+    {
+      "id": "16",
+      "title": "Beach Music Party",
+      "description": "Enjoy music and entertainment at the beach.",
+      "category": "Entertainment",
+      "city": "Galle",
+      "date": "2027-03-25",
+      "price": 2200,
+      "availableSeats": 180
+    },
+    {
+      "id": "17",
+      "title": "Digital Marketing Seminar",
+      "description": "Discover modern digital marketing techniques.",
+      "category": "Education",
+      "city": "Kandy",
+      "date": "2027-04-01",
+      "price": 1800,
+      "availableSeats": 55
+    },
+    {
+      "id": "18",
+      "title": "Street Food Festival",
+      "description": "Taste a variety of delicious street foods.",
+      "category": "Food",
+      "city": "Jaffna",
+      "date": "2027-04-05",
+      "price": 700,
+      "availableSeats": 130
+    },
+    {
+      "id": "19",
+      "title": "Badminton Tournament",
+      "description": "Watch exciting badminton matches.",
+      "category": "Sports",
+      "city": "Negombo",
+      "date": "2027-04-10",
+      "price": 1000,
+      "availableSeats": 100
+    },
+    {
+      "id": "20",
+      "title": "Creative Design Workshop",
+      "description": "Learn graphic design and creative techniques.",
+      "category": "Art",
+      "city": "Colombo",
+      "date": "2027-04-15",
+      "price": 2800,
+      "availableSeats": 40
+    }
+  ],
+  "bookings": [
+    {
+      "eventId": "1",
+      "name": "Shaheeka",
+      "email": "shaheeka@gmail.com",
+      "guests": 2,
+      "id": "4UeF8W2WhhM"
+    },
+    {
+      "eventId": "1",
+      "name": "Shaheeka",
+      "email": "shaheeka@gmail.com",
+      "guests": 1,
+      "id": "hXsIGlS48-E"
+    },
+    {
+      "eventId": "1",
+      "name": "Shaheeka",
+      "email": "shaheeka@gmail.com",
+      "guests": 1,
+      "id": "3Rxr1th7Yx8"
+    }
+  ]
+}
+

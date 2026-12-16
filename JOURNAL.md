@@ -30,3 +30,5 @@ Learned to design an Event Detail Page using HTML and CSS.
 • Completed self-study on JavaScript Arrays and Objects.
 • Learned and practiced Array Methods such as map(), filter(), reduce(), and find(), along with Destructuring.
 • Built basic search and filter logic using a local array of events.
+
+Set up json-server and created a db.json file with 20 sample events. Added the npm run api script to the project. Learned about getEvents(), getEvent(id), and createBooking() functions. Also learned basic API error handling.
