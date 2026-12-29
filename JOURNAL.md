@@ -39,3 +39,5 @@ Added search by event title and filters by category, city, and date range. Made 
 
 Created an Event Detail Page, retrieved the event ID, and displayed the selected event details, including title, date, time, location, price, and available seats.
  Created a booking form for users and displayed a success message after successful booking.
+
+ Implemented a Favourite feature for events by adding a Favourite button that allows users to add events to and remove events from their favourites.
