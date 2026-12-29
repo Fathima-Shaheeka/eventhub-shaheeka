@@ -37,3 +37,5 @@ Fetched events from the API and displayed them on the page. Added loading, empty
 
 Added search by event title and filters by category, city, and date range. Made all search and filter options work together to find events easily.
 
+Created an Event Detail Page, retrieved the event ID, and displayed the selected event details, including title, date, time, location, price, and available seats.
+ Created a booking form for users and displayed a success message after successful booking.
